@@ -1,38 +1,35 @@
-import "./App.css";
+ import Counter from "./Counter"
+import Greet from "./Greet"
+import Toggle from "./Toggle"
+
 
 function App() {
+ 
+   
+
   return (
-    <div className="app">
-      {/* Navbar */}
-      <nav className="navbar">
-        <h2 className="logo">Webfolio X</h2>
+    <>
+          <Counter/>
 
-        <ul className="nav-links">
-          <li>About</li>
-          <li>Portfolio</li>
-          <li>Contact</li>
-          <li>Pages ▾</li>
-        </ul>
-      </nav>
+          <br />
+          <br />
 
-      {/* Hero Section */}
-      <section className="hero">
-        <h1>
-          Webfolio X Webflow Template <br /> and UI Kit
-        </h1>
+          <Greet/>
 
-        <p>
-          Presenting Webfolio X, our ultimate multi-purpose portfolio
-          Webflow Template & UI Kit.
-        </p>
+          <br />
+          <br />
 
-        <div className="buttons">
-          <button className="btn primary">Get template →</button>
-          <button className="btn secondary">Browse pages →</button>
-        </div>
-      </section>
-    </div>
-  );
+          <Counter/>
+
+          <br />
+          <br />
+
+          <Toggle />
+
+
+
+
+    </>
+  )
 }
-
-export default App;
+export default App
