@@ -1,34 +1,61 @@
  import Counter from "./Counter"
 import Greet from "./Greet"
 import Toggle from "./Toggle"
+import Home from "./Home"
+import Props from "./Props"
 
 
+
+
+
+
+
+
+
+import {BrowserRouter, Route, Routes, Link} from 'react-router-dom'
 function App() {
- 
    
-
-  return (
+return (
     <>
-          <Counter/>
+    <BrowserRouter>
 
-          <br />
-          <br />
+      <nav>
 
-          <Greet/>
+          <Link to= "/">Home Page</Link>
 
-          <br />
-          <br />
+          <Link to= "/counter">Counter</Link>
 
-          <Counter/>
+          <Link to= "/greet">Greet</Link>
 
-          <br />
-          <br />
+          <Link to = "/toggle"> Toggle</Link>
 
-          <Toggle />
+          <Link to = "/props"> Props</Link>
 
+      </nav>
 
 
+      <Routes>
 
+          <Route path="/" element={<Home/>} />
+
+          <Route path="/counter" element={<Counter/>} />
+
+          <Route path="/greet" element={<Greet/>} />
+
+          <Route path="/toggle" element={<Toggle/>} />
+
+          <Route path="/props" element={<Props name="John Doe" age={22}/>} />
+
+
+
+
+
+
+        
+      </Routes>
+       
+  
+    </BrowserRouter>
     </>
   )
 }

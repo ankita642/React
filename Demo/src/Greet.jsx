@@ -16,6 +16,12 @@ const Greet = () => {
             <h1> Welcome To React</h1>
             <button onClick={showMessage}>Click Me</button>
             <p>{message}</p>
+
+            <input
+            type= "text"
+            value={name}
+            onChange={(e)=> setName(e.target.value)}
+            />
     </div>
   )
 }
